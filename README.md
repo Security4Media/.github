@@ -5,4 +5,5 @@ files in this repo as the fallback for any repository in the organization that d
 own copy.
 
 * [`SECURITY.md`](SECURITY.md) - default vulnerability reporting policy for Security4Media
+* [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) - default Code of Conduct for Security4Media
   open source projects.
