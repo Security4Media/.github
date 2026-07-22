@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🔒 Report a security vulnerability
+    url: mailto:security@security4media.org
+    about: Please do not report security vulnerabilities through public GitHub issues - email us directly instead.
