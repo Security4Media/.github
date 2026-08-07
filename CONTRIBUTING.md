@@ -47,7 +47,7 @@ Looking at the existing issues is a great way to find something to contribute on
 ## Code of Conduct
 
 This project has adopted the [Security4Media Open Source Code of Conduct](CODE_OF_CONDUCT.md).
-Report issues to info@security4media.org.
+Report issues to maintainers@security4media.org
 
 ## Security issue notifications
 
